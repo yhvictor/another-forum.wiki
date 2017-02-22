@@ -55,6 +55,7 @@ Welcome to the another-forum wiki!
 # Reply thread
 ## Send
 + token
++ thread_id
 + content
 
 ## Return
