@@ -55,6 +55,7 @@ Welcome to the another-forum wiki!
 ## Send
 + token
 + content
+
 ## Return
 + status
 
