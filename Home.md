@@ -50,7 +50,7 @@ Welcome to the another-forum wiki!
 
 ## Return
 + status
-+ thread_id opt
++ thread_id
 
 # Reply thread
 ## Send
