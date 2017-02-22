@@ -52,7 +52,7 @@ Welcome to the another-forum wiki!
 + status
 + thread_id opt
 
-# reply thread
+# Reply thread
 ## Send
 + token
 + content
