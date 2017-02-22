@@ -4,6 +4,7 @@ Welcome to the another-forum wiki!
 ## Send
 + user_id
 + md5(salt?)
+
 ## Return
 + status
 
